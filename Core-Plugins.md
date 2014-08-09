@@ -2,7 +2,7 @@ These are the Plushu plugins that make up the App Ecosystem implemented by Plusk
 
 See [[Additional Plugins]] for plugins you can install to add extra functionality.
 
-See [[Core Plugin Alternatives]] for plugins that can be used to replace these plugins.
+See [[Alternative Core Plugins]] for plugins that can be used to supplement or replace these plugins.
 
 ## Dependency / Integration plugins
 
