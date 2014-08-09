@@ -1,4 +1,8 @@
-This is a quick reference sheet for analogous commands between Plusku, [Dokku][], and the Heroku Toolbelt. Note that this is **not** a series of find-and-replace rules. You should understand the differences in semantics before trying to translate from one to another.
+This is a quick reference sheet for analogous commands between Plusku, [Dokku][], and the Heroku Toolbelt.
+
+[Dokku]: https://github.com/progrium/dokku
+
+Note that this is **not** a series of find-and-replace rules. You should understand the differences in semantics before trying to translate from one to another.
 
 Dokku commands dealing with plugins are performed as root with `/var/lib/dokku/plugins` as the working directory. `plushu` and `dokku` commands are based on an alias or script for sending commands to the server: see the [Client](https://github.com/plushu/plushu/wiki/Dokku-Rosetta-Stone) page on the Plushu wiki.
 
