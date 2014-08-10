@@ -15,5 +15,5 @@ Dokku commands dealing with plugins are performed as root with `/var/lib/dokku/p
 | `heroku config --shell -a <app>` | `dokku config --shell <app>` | `plushu config <app>` |
 | `heroku config -a <app>` | `dokku config <app>` | `plushu config:pretty <app>` |
 | `heroku fork -a <srcapp> --confirm <srcapp> <destapp>` | *none* | `plushu apps:fork <srcapp> <destapp>` |
-| `heroku destroy -a <app> --confirm <app>` | `dokku delete <app>` | `plushu apps:destroy <app>` |
+| `heroku apps:destroy -a <app> --confirm <app>` | `dokku delete <app>` | `plushu apps:destroy <app>` |
 | `heroku apps:open -a <app>` | `xdg-open $(dokku url <app>)` | <code>xdg-open $(plushu domains:link &lt;app&gt; &#124; head -n 1)</code> |
