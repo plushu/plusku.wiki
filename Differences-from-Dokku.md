@@ -16,6 +16,7 @@ See the [Plushu Differences from Dokku](https://github.com/plushu/plushu/wiki/Di
 - plushu-git-receive-app listens on the `update` hook, and only starts the app lifecycle for code pushed on the "master" branch. For any other branches, it accepts the push and does nothing else with it.
   - Dokku uses the pre-receive hook, and prints a "deploy did not complete" warning for *every* branch it receives that *isn't* master.
   - See [plushu/plushu-git-receive-app#1](https://github.com/plushu/plushu-git-receive-app/issues/1).
+  - The plushu-git-receive-warn-no-master plugin adds a similar warning to Plushu. While it is not included as a part of plushu-plusku, it *is* included as part of plushu-dokku.
 
 ## File locations and contents
 
