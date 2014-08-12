@@ -11,6 +11,12 @@ See the [Plushu Differences from Dokku](https://github.com/plushu/plushu/wiki/Di
 - Plushu app plugins clean up images/containers as soon as possible.
   - Dokku creates several images and containers in the course of receiving an app, then "cleans up" by deleting all exited containers or unnamed images the next time a build starts.
 
+## Git behaviors
+
+- plushu-git-receive-app listens on the `update` hook, and only starts the app lifecycle for code pushed on the "master" branch. For any other branches, it accepts the push and does nothing else with it.
+  - Dokku uses the pre-receive hook, and prints a "deploy did not complete" warning for *every* branch it receives that *isn't* master.
+  - See [plushu/plushu-git-receive-app#1](https://github.com/plushu/plushu-git-receive-app/issues/1).
+
 ## File locations and contents
 
 - Plushu app plugins keeps app info in an app directory under $PLUSHU_ROOT/apps.
