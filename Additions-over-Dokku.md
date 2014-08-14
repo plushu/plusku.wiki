@@ -15,3 +15,4 @@ And here are some improvements that come with the Plusku base ecosystem:
 - Plusku supports addon containers for apps to provide services like datastores (Redis, RethinkDB, MongoDB, PostgreSQL, etc).
 - Plusku allows you to create an app and configure it before you first push and deploy it.
 - Plusku doesn't accept Git pushes for apps that don't exist (although this mild misfeature can be re-added by installing the `git-receive-init` plugin).
+- Plusku doesn't print a warning when pushing non-master branches. (Installing the `git-receive-warn-no-master` plugin will add a warning if a push includes *no* master branch updates).
