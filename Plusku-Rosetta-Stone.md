@@ -43,3 +43,4 @@ Note that, with Plusku, the `--app` option only works *before* the command is sp
 | `heroku fork <destapp>` | *none* | `plushu apps:fork <destapp>` |
 | `heroku apps:destroy` | `dokku delete <app>` | `plushu apps:destroy <app>` |
 | `heroku apps:open` | `xdg-open http://$(dokku url <app>)` | <code>xdg-open $(plushu domains:link &#124; head -n 1)</code> |
+| `heroku addons:list` | *none* | `plushu services` |
