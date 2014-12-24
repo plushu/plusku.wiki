@@ -33,17 +33,17 @@ Note that, with Plusku, the `--app` option only works *before* the command is sp
 ## Commands
 
 | heroku | dokku | plushu | Explained |
-| --- | --- | --- |
-| `heroku plugins:install <url>` | `git clone <url> <plugin> && dokku plugins-install` | `plushu plugins:install <url>` |
-| `heroku plugins:uninstall <plugin>` | `rm -rf <plugin>` | `plushu plugins:uninstall <plugin>...` |
-| `heroku plugins:update [<plugin>]` | `GIT_DIR=<plugin> git pull` | `plushu plugins:update [<plugin>...]` |
-| `heroku domains` | `dokku url <app>` | `plushu domains:all` | [Domains](#domains)
-| `heroku config --shell ` | `dokku config --shell <app>` | `plushu config` |
-| `heroku config` | `dokku config <app>` | `plushu config:pretty` |
-| `heroku fork <destapp>` | *none* | `plushu apps:fork <destapp>` |
-| `heroku apps:destroy` | `dokku delete <app>` | `plushu apps:destroy` |
+| --- | --- | --- | --- |
+| `heroku plugins:install <url>` | `git clone <url> <plugin> && dokku plugins-install` | `plushu plugins:install <url>` | |
+| `heroku plugins:uninstall <plugin>` | `rm -rf <plugin>` | `plushu plugins:uninstall <plugin>...` | |
+| `heroku plugins:update [<plugin>]` | `GIT_DIR=<plugin> git pull` | `plushu plugins:update [<plugin>...]` | |
+| `heroku domains` | `dokku url <app>` | `plushu domains:all` | [Domains](#domains) |
+| `heroku config --shell ` | `dokku config --shell <app>` | `plushu config` | |
+| `heroku config` | `dokku config <app>` | `plushu config:pretty` | |
+| `heroku fork <destapp>` | *none* | `plushu apps:fork <destapp>` | |
+| `heroku apps:destroy` | `dokku delete <app>` | `plushu apps:destroy` | |
 | `heroku apps:open` | `xdg-open http://$(dokku url <app>)` | <code>xdg-open $(plushu domains:link &#124; head -n 1)</code> | [Opening](#opening) |
-| `heroku addons:list` | *none* | `plushu services` |
+| `heroku addons:list` | *none* | `plushu services` | |
 
 ## Explanations
 
