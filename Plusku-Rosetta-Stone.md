@@ -2,7 +2,7 @@ This is a quick reference sheet for analogous commands between Plusku, [Dokku][]
 
 [Dokku]: https://github.com/progrium/dokku
 
-Note that this is **not** a series of find-and-replace rules. You should understand the differences in semantics, as explained in the sections linked in the fourth column, before trying to translate from one to another.
+Note that this is **not** a series of find-and-replace rules. You should understand the differences in semantics (as explained in the sections linked in the fourth column of the table) before trying to translate from one to another.
 
 ## Environment
 
